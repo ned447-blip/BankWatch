@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-11-29T01:28:54Z",
-  "content_hash": "4840dbc7d200d46edbb318f78e4a328ee6b112bcf7b88c2ba27dc45395cf9eb1",
+  "captured_at": "2026-11-30T02:09:26Z",
+  "content_hash": "2dfc5369bcedd3f92af99b510132dad774d80ef7e757818d333ffbb66b9c6e9f",
   "fields": {
     "annual_fee": {
       "snippet": "ts with eligible purchases. $175 annual card fee $125 annual qantas rewards program fee 23.98",
@@ -62,11 +62,6 @@
       "is_terms": true,
       "label": "PDF-file Amplify Terms and Conditions (PDF 181KB)"
     },
-    "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/personal/credit-cards/bom_credit_card_terms_and_conditions.pdf": {
-      "hash": "594a23bd21ffadcb5d0e0b1d0003849c484c6fde55496871d64ecf34ce69b5bc",
-      "is_terms": true,
-      "label": "PDF-file Credit Card Terms and Conditions (PDF 268KB)"
-    },
     "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/personal/credit-cards/bom_credit_card_terms_and_conditions.pdf?appAction=exit": {
       "hash": "594a23bd21ffadcb5d0e0b1d0003849c484c6fde55496871d64ecf34ce69b5bc",
       "is_terms": true,
@@ -86,6 +81,11 @@
       "hash": "c6b596fb20146e8210eccdf884263837bd80255074785b9ee8655c830f91f28c",
       "is_terms": true,
       "label": "Samsung Pay Terms and Conditions"
+    },
+    "https://www.bankofmelbourne.com.au/content/dam/bsa/downloads/personal/credit-cards/bsa_credit_card_terms_and_conditions.pdf": {
+      "hash": "d5596c2b43e6e269c85e98343bd697d0faf57f8cd2fb0cb92917cced23b44296",
+      "is_terms": true,
+      "label": "PDF-file Credit Card Terms and Conditions (PDF 351KB)"
     }
   },
   "target_id": "amp-qantas-platinum",
