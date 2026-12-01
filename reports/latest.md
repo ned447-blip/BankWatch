@@ -1,6 +1,6 @@
-# BankWatch — 2026-11-30
+# BankWatch — 2026-12-01
 
-_Run at 02:24 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
+_Run at 09:50 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
@@ -12,11 +12,10 @@ _None._
 
 _None._
 
-## 🗑️ Withdrawn products (4)
-- **westpac** — https://www.westpac.com.au/credit-cards/credit-card-changes
-- **commbank** — https://www.commbank.com.au/brighter/credit-cards/how-do-credit-cards-work.html
-- **commbank** — https://www.commbank.com.au/credit-cards/eligibility-checker-b.html
-- **commbank** — https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MiJ9
+## 🗑️ Withdrawn products (3)
+- **commbank** — https://www.commbank.com.au/articles/credit-cards/how-do-credit-cards-work.html
+- **commbank** — https://www.commbank.com.au/credit-cards.html
+- **commbank** — https://www.commbank.com.au/credit-cards/creditcardschanges.html
 
 ## ⚠️ Unverified — manual review needed (14)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -60,21 +59,19 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (6)
-- **bom_amplify** · `amp-rewards-signature` — page content changed, no tracked field moved. <https://www.bankofmelbourne.com.au/personal/credit-cards/rewards/amplify-rewards-signature>
-- **bom_amplify** · `amp-rewards-platinum` — page content changed, no tracked field moved. <https://www.bankofmelbourne.com.au/personal/credit-cards/rewards/amplify-rewards-platinum>
-- **bom_amplify** · `amp-qantas-signature` — page content changed, no tracked field moved. <https://www.bankofmelbourne.com.au/personal/credit-cards/frequent-flyer/amplify-signature>
-- **bom_amplify** · `amp-qantas-platinum` — page content changed, no tracked field moved. <https://www.bankofmelbourne.com.au/personal/credit-cards/frequent-flyer/amplify-platinum>
+## 🟡 Non-material changes (4)
 - **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
-- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
+- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MCw4NDYxNzM6MTowfDIsODQ2MTczOjE6MHwxIn0%3D>
+- **commbank** · `cba-smart` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/smart.html>
+- **commbank** · `cba-ultimate` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/ultimate.html>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (26)
+## ✅ Verified, no change (28)
 
-_26 of 53 targets verified unchanged. 14 could not be verified (above)._
+_28 of 53 targets verified unchanged. 14 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._
