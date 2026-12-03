@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T16:16:01Z",
+  "captured_at": "2026-12-03T20:48:58Z",
   "content_hash": "dbfcf640279a0c9b5c1dd9a0bf3785b6bf3a4e60435c85c6b556d679fdda03c2",
   "fields": {
     "annual_fee": {
@@ -81,6 +81,11 @@
       "hash": "b465e873c448badeb4b1dc8395a063d057d3f282dc87df97a4cc8ea1f364ba4b",
       "is_terms": true,
       "label": "Google Pay Terms and Conditions"
+    },
+    "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/ways-to-pay/samsung-pay-bom-tc.pdf": {
+      "hash": "c6b596fb20146e8210eccdf884263837bd80255074785b9ee8655c830f91f28c",
+      "is_terms": true,
+      "label": "Samsung Pay Terms and Conditions"
     }
   },
   "target_id": "amp-rewards-platinum",
