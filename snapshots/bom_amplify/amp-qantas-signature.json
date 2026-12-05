@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T20:50:06Z",
+  "captured_at": "2026-12-05T02:38:22Z",
   "content_hash": "58389a7e6f301409b9a506d08cf9dcbfa5238e5ef84836400788ba91963e4155",
   "fields": {
     "annual_fee": {
@@ -41,6 +41,11 @@
       "hash": "c39c093933f35a50212bd4b896c2a81d32b66056ba1981a6227dbbf1f263bbe7",
       "is_terms": true,
       "label": "PDF-file Credit Card Complimentary Insurance Terms and Conditions (PDF 380KB)"
+    },
+    "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/accounts_and_cards/bom-cc-fee-charges.pdf?appAction=exit": {
+      "hash": "97d19223d6cf3d0b625d76ef0d0e50bd94bf0bc45a94b78eed930a8532794c7a",
+      "is_terms": true,
+      "label": "PDF-file Credit Card Accounts Fees and Charges (PDF 151KB)"
     },
     "https://www.bankofmelbourne.com.au/content/dam/bom/downloads/personal/credit-cards/bom-eligible-australian-visa-list.pdf": {
       "hash": "3e9bf7d0546e163eba4db0167be6232a9a9bf88ee36e8e763a15889c88daf116",
