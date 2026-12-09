@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-08T07:03:06Z",
-  "content_hash": "3350c16e7a6a8029e456df725a0db49ca5d1fc3f197225dcb3bcd8fe550fd62a",
+  "captured_at": "2026-12-09T05:03:00Z",
+  "content_hash": "bfa9c0f3aa96298766f18ca3218ecc552ff5bf567e80635057e0c367446a2649",
   "fields": {
     "annual_fee": {
       "snippet": "",
@@ -57,8 +57,13 @@
       "is_terms": true,
       "label": "ANZ Frequent Flyer Reward Terms and Conditions (PDF)"
     },
+    "https://www.anz.com.au/content/dam/anzcomau/documents/pdf/anz-platinum-and-black-complimentary-insurance-booklet-07-06-2024.pdf": {
+      "hash": "39bad72cb08de44416cf0467d73a897aeaa9b597961308fe8d2a0b7bff132f53",
+      "is_terms": false,
+      "label": "ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)"
+    },
     "https://www.anz.com.au/content/dam/anzcomau/documents/pdf/anz-platinum-and-black-complimentary-insurance-booklet.pdf": {
-      "hash": "ab681c6d44130d48e7d7c6b3d071c2b7b6ec6497a078bb8abae72c19e7ad9119",
+      "hash": "983abdfc7a5102b60c7c319dc2b0958e430e683c3f0feb22fb43bd8fbee7888b",
       "is_terms": false,
       "label": "ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)"
     },
@@ -91,11 +96,6 @@
       "hash": "46b1a2617a16dc65ae5e0b897061a139a42d5a7f9c6102f24a6649b87ed5ef32",
       "is_terms": false,
       "label": "Google Pay (PDF)"
-    },
-    "https://www.anz.com.au/content/dam/anzcomau/documents/pdf/phase-one-anz-platinum-and-black-complimentary-insurance-booklet.pdf": {
-      "hash": "56057f990f316c1fef861b1b2b3df9315ec3243cadefad78682674c94d045238",
-      "is_terms": false,
-      "label": "ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)"
     },
     "https://www.anz.com.au/content/dam/anzcomau/documents/pdf/phase-two-anz-platinum-and-black-complimentary-insurance-booklet.pdf": {
       "hash": "3634a7058c4246e1ac940043cf6768e4f2f66b9bb1030fd89c3c2d0501fa8228",

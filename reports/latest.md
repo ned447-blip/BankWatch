@@ -1,22 +1,31 @@
-# BankWatch — 2026-12-08
+# BankWatch — 2026-12-09
 
-_Run at 07:12 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
+_Run at 05:13 UTC · 53 targets checked · 3 material · 0 new · 14 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
-## 🔴 Material changes (0)
+## 🔴 Material changes (3)
 
-_None._
+### anz · `anz-rewards-platinum`
+<https://www.anz.com.au/personal/credit-cards/rewards-platinum/>
+- **T&C PDF changed:** [ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)](https://www.anz.com.au/content/dam/anzcomau/documents/pdf/anz-platinum-and-black-complimentary-insurance-booklet.pdf)
+
+### anz · `anz-ff-black`
+<https://www.anz.com.au/personal/credit-cards/frequent-flyer-black/>
+- **T&C PDF changed:** [ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)](https://www.anz.com.au/content/dam/anzcomau/documents/pdf/anz-platinum-and-black-complimentary-insurance-booklet.pdf)
+
+### anz · `anz-ff-platinum`
+<https://www.anz.com.au/personal/credit-cards/frequent-flyer-platinum/>
+- **T&C PDF changed:** [ANZ Platinum and Black Credit Card Complimentary Insurance booklet (PDF)](https://www.anz.com.au/content/dam/anzcomau/documents/pdf/anz-platinum-and-black-complimentary-insurance-booklet.pdf)
 
 ## 🆕 New products (0)
 
 _None._
 
-## 🗑️ Withdrawn products (4)
-- **nab** — https://www.nab.com.au/personal/credit-cards/calculators-and-tools/product-selector
-- **commbank** — https://www.commbank.com.au/brighter/credit-cards/how-do-credit-cards-work.html
-- **commbank** — https://www.commbank.com.au/credit-cards/eligibility-checker-b.html
-- **commbank** — https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MiJ9
+## 🗑️ Withdrawn products (3)
+- **commbank** — https://www.commbank.com.au/articles/credit-cards/how-do-credit-cards-work.html
+- **commbank** — https://www.commbank.com.au/credit-cards.html
+- **commbank** — https://www.commbank.com.au/credit-cards/charge-card/premiumcard.html
 
 ## ⚠️ Unverified — manual review needed (14)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -60,17 +69,16 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (2)
-- **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
-- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
+## 🟡 Non-material changes (1)
+- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MCw4NDYxNzM6MTowfDIsODQ2MTczOjE6MHwxIn0%3D>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (30)
+## ✅ Verified, no change (28)
 
-_30 of 53 targets verified unchanged. 14 could not be verified (above)._
+_28 of 53 targets verified unchanged. 14 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._

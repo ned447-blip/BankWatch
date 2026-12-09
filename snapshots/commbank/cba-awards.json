@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-08T07:05:50Z",
-  "content_hash": "421437d2083bdd8beb6bf52729d69a31df577227cd1433b73b38333e7ea2f384",
+  "captured_at": "2026-12-09T05:05:45Z",
+  "content_hash": "65f3e1474a7387380ea7da0dfb3d1a3f1c496def195069787857525c3dd37690",
   "fields": {
     "annual_fee": {
       "snippet": "",
@@ -38,5 +38,5 @@
   "issuer_key": "commbank",
   "pdfs": {},
   "target_id": "cba-awards",
-  "url": "https://www.commbank.com.au/credit-cards.html"
+  "url": "https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MCw4NDYxNzM6MTowfDIsODQ2MTczOjE6MHwxIn0%3D"
 }
