@@ -1,6 +1,6 @@
-# BankWatch — 2026-12-12
+# BankWatch — 2026-12-13
 
-_Run at 11:00 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
+_Run at 09:01 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
@@ -12,8 +12,10 @@ _None._
 
 _None._
 
-## 🗑️ Withdrawn products (1)
-- **nab** — https://www.nab.com.au/personal/credit-cards/calculators-and-tools/product-selector
+## 🗑️ Withdrawn products (3)
+- **commbank** — https://www.commbank.com.au/brighter/credit-cards/how-do-credit-cards-work.html
+- **commbank** — https://www.commbank.com.au/credit-cards/eligibility-checker-b.html
+- **commbank** — https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MiJ9
 
 ## ⚠️ Unverified — manual review needed (14)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -57,16 +59,17 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (1)
+## 🟡 Non-material changes (2)
 - **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
+- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (31)
+## ✅ Verified, no change (30)
 
-_31 of 53 targets verified unchanged. 14 could not be verified (above)._
+_30 of 53 targets verified unchanged. 14 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._

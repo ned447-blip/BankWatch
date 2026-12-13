@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-12T10:52:26Z",
-  "content_hash": "65f3e1474a7387380ea7da0dfb3d1a3f1c496def195069787857525c3dd37690",
+  "captured_at": "2026-12-13T08:53:50Z",
+  "content_hash": "9f758cf9c2ad82ed69071e570e3c09162c8cf4486c8ea95c5b6acc53625c4ed6",
   "fields": {
     "annual_fee": {
       "snippet": "",
@@ -31,12 +31,12 @@
       "value": 6.0
     },
     "purchase_rate": {
-      "snippet": "don't bank online with us? get started purchase interest rate 10.99% p.a. to 15.99% p.a. (reviewed periodically a",
+      "snippet": "don't bank online with us? get started purchase interest rate 10.99% p.a. to 15.99% p.a. 14 monthly fee $6 minimu",
       "value": 10.99
     }
   },
   "issuer_key": "commbank",
   "pdfs": {},
   "target_id": "cba-awards",
-  "url": "https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MCw4NDYxNzM6MTowfDIsODQ2MTczOjE6MHwxIn0%3D"
+  "url": "https://www.commbank.com.au/credit-cards.html"
 }
