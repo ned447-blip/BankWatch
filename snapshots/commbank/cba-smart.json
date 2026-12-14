@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-13T08:53:56Z",
+  "captured_at": "2026-12-14T09:21:05Z",
   "content_hash": "c8f6f163796710e2a544b364ee1aeeabe96a373058307b2ee54f024c8b25bb5d",
   "fields": {
     "annual_fee": {
@@ -38,12 +38,12 @@
   "issuer_key": "commbank",
   "pdfs": {
     "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/ADB1682.pdf": {
-      "hash": "461065da192a61258a2468e2e28f68dd351c8f6b81f68aaa4363c8dc5b76d456",
+      "hash": "52964b9193fea8970596b7104930fa64499a33301b029b136f13c4a40666f607",
       "is_terms": true,
       "label": "standard fees and charges"
     },
     "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/cc-keyfacts.pdf": {
-      "hash": "9b30c1d1b45e18e26a0776ece1fe26c39682594e4128332d47db6e3b1d27bbab",
+      "hash": "82af3fc0c93d5f2176f53d215fa835a2e2834aed2fd9ea3f48b91e5711c34413",
       "is_terms": true,
       "label": "key facts about our credit cards"
     }
