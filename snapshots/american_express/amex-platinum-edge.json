@@ -1,14 +1,14 @@
 {
-  "captured_at": "2026-12-14T09:02:02Z",
-  "content_hash": "891053c5bd76d7bce4913da95a10762ceb4ac6b7634b406f117e5099fdf6f271",
+  "captured_at": "2026-12-15T15:01:52Z",
+  "content_hash": "a1c86b2466d50339372e6795480474fab717a9add7d40f9e1afd8cb70f56669c",
   "fields": {
     "annual_fee": {
-      "snippet": "s key information card type credit card annual fee $0 annual card fee in the first year, savi",
-      "value": 0.0
+      "snippet": "s key information card type credit card annual fee $195 p.a. interest rate 23.99% p.a. on purch",
+      "value": 195.0
     },
     "annual_fee_y1": {
-      "snippet": "rd annual fee $0 annual card fee in the first year, saving you $195 1 interest rate 23.99% p.a. on purchase",
-      "value": 195.0
+      "snippet": "",
+      "value": null
     },
     "bonus_points": {
       "snippet": "",
@@ -31,7 +31,7 @@
       "value": 2
     },
     "purchase_rate": {
-      "snippet": "t year, saving you $195 1 interest rate 23.99% p.a. on purchases 2 interest free period up to 55 days 3",
+      "snippet": "card annual fee $195 p.a. interest rate 23.99% p.a. on purchases 2 interest free period up to 55 days 3",
       "value": 23.99
     }
   },
