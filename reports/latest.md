@@ -1,24 +1,21 @@
 # BankWatch — 2026-12-16
 
-_Run at 15:30 UTC · 53 targets checked · 1 material · 0 new · 13 unverified_
+_Run at 09:43 UTC · 53 targets checked · 0 material · 0 new · 13 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
-## 🔴 Material changes (1)
+## 🔴 Material changes (0)
 
-### american_express · `amex-platinum-edge`
-<https://www.americanexpress.com/en-au/credit-cards/platinum-edge-credit-card/>
-- **Annual fee:** 0 → **195**
-  - context: “…s key information card type credit card annual fee $195 p.a. interest rate 23.99% p.a. on purch…”
+_None._
 
 ## 🆕 New products (0)
 
 _None._
 
 ## 🗑️ Withdrawn products (3)
-- **commbank** — https://www.commbank.com.au/articles/credit-cards/how-do-credit-cards-work.html
-- **commbank** — https://www.commbank.com.au/credit-cards.html
-- **commbank** — https://www.commbank.com.au/credit-cards/charge-card/premiumcard.html
+- **commbank** — https://www.commbank.com.au/brighter/credit-cards/how-do-credit-cards-work.html
+- **commbank** — https://www.commbank.com.au/credit-cards/eligibility-checker-b.html
+- **commbank** — https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MiJ9
 
 ## ⚠️ Unverified — manual review needed (13)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -48,17 +45,21 @@ _None._
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (2)
-- **american_express** · `amex-platinum` — page content changed, no tracked field moved. <https://www.americanexpress.com/en-au/credit-cards/the-platinum-card/>
-- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/exp/credit-cards.html?alloy_redirect=eyJ2IjoxLCJhZCI6Ijg0NjE3MzoxOjB8MCw4NDYxNzM6MTowfDIsODQ2MTczOjE6MHwxIn0%3D>
+## 🟡 Non-material changes (6)
+- **westpac** · `wbc-altitude-qantas-plat` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-qantas-platinum>
+- **westpac** · `wbc-altitude-velocity-black` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-velocity-black>
+- **westpac** · `wbc-altitude-velocity-plat` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-velocity-platinum>
+- **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
+- **nab** · `nab-rewards-platinum` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/rewards-card>
+- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (30)
+## ✅ Verified, no change (27)
 
-_30 of 53 targets verified unchanged. 13 could not be verified (above)._
+_27 of 53 targets verified unchanged. 13 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._

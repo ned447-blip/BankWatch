@@ -1,38 +1,38 @@
 {
-  "captured_at": "2026-12-15T15:06:23Z",
-  "content_hash": "e970df51467b1da743e0f807ff3e8bc8b71c2ca9d0e4c087add58917b9aedc8c",
+  "captured_at": "2026-12-16T09:19:38Z",
+  "content_hash": "5ea3f9852830fdedf9aff83dcdf69c13c8f49af27a2c48be42d241f8d4646888",
   "fields": {
     "annual_fee": {
-      "snippet": "red $30,000 p.a. new cards only. annual card fee $175 annual altitude qantas rewards program",
-      "value": 175.0
+      "snippet": "is withdrawn. after the first year, the card fee reverts to $, and will be debited to your card accoun",
+      "value": null
     },
     "annual_fee_y1": {
-      "snippet": "to apply and get a $99 card fee for the first year. [2] a $125 annual qantas rewards program fee still",
-      "value": 125.0
+      "snippet": "efore the offer is withdrawn. after the first year, the card fee reverts to $, and will be debited to your card accoun",
+      "value": null
     },
     "bonus_points": {
-      "snippet": "dit card benefits. you could earn up to 50,000 bonus qantas points [1] see full offer details below. alrea",
-      "value": 50000.0
+      "snippet": "",
+      "value": null
     },
     "cash_advance_rate": {
-      "snippet": "able purchase rate 23.98% p.a. variable cash advance rate 23.99% p.a. minimum credit limit $3,000 minimum inc",
-      "value": 23.99
+      "snippet": "",
+      "value": null
     },
     "interest_free_days": {
-      "snippet": "e sub-limits and eligibility apply. [5] up to 45 days interest-free - to give you more opport",
-      "value": 45.0
+      "snippet": "",
+      "value": null
     },
     "min_spend": {
-      "snippet": "00 bonus qantas points in year 1 if you spend $6k+ on eligible purchases [3] within 90 days of new card approval and an extra",
-      "value": 6.0
+      "snippet": "",
+      "value": null
     },
     "min_spend_months": {
-      "snippet": "d $6k+ on eligible purchases [3] within 90 days of new card approval and an extra 20,00",
-      "value": 3
+      "snippet": "",
+      "value": null
     },
     "purchase_rate": {
-      "snippet": "urchases. [3] new cards only . variable purchase rate 23.98% p.a. variable cash advance rate 23.99% p.a.",
-      "value": 23.98
+      "snippet": "",
+      "value": null
     }
   },
   "issuer_key": "westpac",

@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-15T15:26:37Z",
+  "captured_at": "2026-12-16T09:39:52Z",
   "content_hash": "088c0eff9d5fa761a330a5f35b5f051e9925c362c53eeb614fde20ed98a7fc4e",
   "fields": {
     "annual_fee": {
@@ -37,6 +37,11 @@
   },
   "issuer_key": "bankwest",
   "pdfs": {
+    "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20040121-160524.pdf": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "is_terms": false,
+      "label": "Financial Services Guide"
+    },
     "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20050801-144423.pdf": {
       "hash": "aec446f6212ee44323e4a33d39b5ed8c65196a90e3e601964690a8a86e5ce049",
       "is_terms": true,
