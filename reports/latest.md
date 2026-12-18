@@ -1,6 +1,6 @@
-# BankWatch — 2026-12-17
+# BankWatch — 2026-12-18
 
-_Run at 01:55 UTC · 53 targets checked · 0 material · 0 new · 13 unverified_
+_Run at 00:05 UTC · 53 targets checked · 0 material · 0 new · 13 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
@@ -11,6 +11,10 @@ _None._
 ## 🆕 New products (0)
 
 _None._
+
+## 🗑️ Withdrawn products (2)
+- **nab** — https://www.nab.com.au/content/nabrwd/en/personal/credit-cards/calculators-and-tools/product-selector
+- **nab** — https://www.nab.com.au/content/nabrwd/en/personal/credit-cards/offers
 
 ## ⚠️ Unverified — manual review needed (13)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -52,23 +56,16 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (8)
-- **westpac** · `wbc-altitude-qantas-plat` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-qantas-platinum>
-- **westpac** · `wbc-altitude-velocity-black` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-velocity-black>
-- **westpac** · `wbc-altitude-velocity-plat` — page content changed, no tracked field moved. <https://www.westpac.com.au/credit-cards/reward/altitude-velocity-platinum>
+## 🟡 Non-material changes (1)
 - **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
-- **nab** · `nab-rewards-platinum` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/rewards-card>
-- **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
-- **commbank** · `cba-smart` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/smart.html>
-- **commbank** · `cba-ultimate` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/ultimate.html>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (25)
+## ✅ Verified, no change (32)
 
-_25 of 53 targets verified unchanged. 13 could not be verified (above)._
+_32 of 53 targets verified unchanged. 13 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._

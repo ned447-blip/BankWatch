@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T01:29:51Z",
+  "captured_at": "2026-12-17T23:40:10Z",
   "content_hash": "ed3794c8c45862d9857b33379450bd4cf616260e2ab37a08a30fbaadc8ef7b0d",
   "fields": {
     "annual_fee": {
@@ -71,11 +71,6 @@
       "hash": "05d03a9ef107f4fa9dab1ab9da1cb9bb720df53aded32e24cf4b8b3e5d07c9ae",
       "is_terms": true,
       "label": "PartPay Card Terms and Conditions (PDF)"
-    },
-    "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/credit-cards/wbc-eligible-australian-visa-list.pdf": {
-      "hash": "f0e7c655daf1dacdaa81705f4de0faf6a49c0a9ceb1efd64e538c4df826f36de",
-      "is_terms": false,
-      "label": "eligible Australian visa (PDF)"
     },
     "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/credit-cards/westpac-altitude-terms-and-conditions.pdf": {
       "hash": "79a63476fa4a4cf786cc96d05b282907a7809c353ca5e8936f3f8cc32ec13a0e",
