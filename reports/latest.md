@@ -1,26 +1,16 @@
-# BankWatch — 2026-12-22
+# BankWatch — 2026-12-23
 
-_Run at 02:33 UTC · 53 targets checked · 2 material · 0 new · 14 unverified_
+_Run at 00:54 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
-## 🔴 Material changes (2)
+## 🔴 Material changes (0)
 
-### bankwest · `bkw-qantas-frequent-flyer`
-<https://www.bankwest.com.au/credit-cards/qantas-frequent-flyer>
-- **T&C PDF changed:** [Credit Card Account Access Conditions of Use (PDF)](https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20050801-144423.pdf)
-
-### bankwest · `bkw-rewards`
-<https://www.bankwest.com.au/credit-cards/rewards>
-- **T&C PDF changed:** [Credit Card Account Access Conditions of Use (PDF)](https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20050801-144423.pdf)
+_None._
 
 ## 🆕 New products (0)
 
 _None._
-
-## 🗑️ Withdrawn products (2)
-- **nab** — https://www.nab.com.au/content/nabrwd/en/personal/credit-cards/calculators-and-tools/product-selector
-- **nab** — https://www.nab.com.au/content/nabrwd/en/personal/credit-cards/offers
 
 ## ⚠️ Unverified — manual review needed (14)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
@@ -64,17 +54,18 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
 
-## 🟡 Non-material changes (2)
-- **nab** · `nab-rewards-signature` — page content changed, no tracked field moved. <https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/travel-card>
+## 🟡 Non-material changes (3)
 - **commbank** · `cba-awards` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards.html>
+- **commbank** · `cba-smart` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/smart.html>
+- **commbank** · `cba-ultimate` — page content changed, no tracked field moved. <https://www.commbank.com.au/credit-cards/ultimate.html>
 
 ## 🔎 Discovery — new ADIs to review (0)
 
 _None._
 
-## ✅ Verified, no change (28)
+## ✅ Verified, no change (29)
 
-_28 of 53 targets verified unchanged. 14 could not be verified (above)._
+_29 of 53 targets verified unchanged. 14 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._
