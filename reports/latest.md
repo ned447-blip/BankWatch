@@ -1,6 +1,6 @@
-# BankWatch — 2026-12-27
+# BankWatch — 2026-12-28
 
-_Run at 00:06 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
+_Run at 00:10 UTC · 53 targets checked · 0 material · 0 new · 17 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
@@ -12,14 +12,17 @@ _None._
 
 _None._
 
-## 🗑️ Withdrawn products (1)
-- **nab** — https://www.nab.com.au/personal/credit-cards/calculators-and-tools/product-selector
-
-## ⚠️ Unverified — manual review needed (14)
+## ⚠️ Unverified — manual review needed (17)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
   - https://www.americanexpress.com/en-au/credit-cards/
 - **anz** · `anz-rewards-black` — blocked: bot challenge detected
   - https://www.anz.com.au/personal/credit-cards/rewards-black/
+- **nab** · `nab-rewards-signature` — blocked: Disallowed by robots.txt
+  - https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/signature-card
+- **nab** · `nab-rewards-platinum` — blocked: Disallowed by robots.txt
+  - https://www.nab.com.au/personal/credit-cards/nab-rewards-cards/platinum-card
+- **nab** · `_listing` — blocked: Disallowed by robots.txt
+  - https://www.nab.com.au/personal/credit-cards
 - **qantas_money** · `qm-everyday` — blocked: Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qantasmoney.com/credit-cards/everyday
 Call log:
 navigating to "https://www.qantasmoney.com/credit-cards/everyday", waiting until "domcontentloaded"
@@ -42,17 +45,17 @@ navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcont
   - https://www.qantasmoney.com/credit-cards
 - **hsbc** · `hsbc-premier` — blocked: Unexpected HTTP 404
   - https://www.hsbc.com.au/credit-cards/products/premier-world-mastercard/
-- **mycard** · `myc-rewards` — blocked: bot challenge detected
+- **mycard** · `myc-rewards` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards/rewards-card
-- **mycard** · `myc-premier` — blocked: bot challenge detected
+- **mycard** · `myc-premier` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards/premier-card
-- **mycard** · `myc-premier-qantas` — blocked: bot challenge detected
+- **mycard** · `myc-premier-qantas` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards/premier-card-qantas
-- **mycard** · `myc-prestige` — blocked: bot challenge detected
+- **mycard** · `myc-prestige` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards/prestige-card
-- **mycard** · `myc-prestige-qantas` — blocked: bot challenge detected
+- **mycard** · `myc-prestige-qantas` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards/prestige-card-qantas
-- **mycard** · `_listing` — blocked: bot challenge detected
+- **mycard** · `_listing` — blocked: Disallowed by robots.txt
   - https://www.mycard.com.au/credit-cards
 - **discovery** · `apra_adis` — offdomain: URL not on allowlist
   - https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
@@ -65,9 +68,9 @@ _None._
 
 _None._
 
-## ✅ Verified, no change (32)
+## ✅ Verified, no change (30)
 
-_32 of 53 targets verified unchanged. 14 could not be verified (above)._
+_30 of 53 targets verified unchanged. 17 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._
