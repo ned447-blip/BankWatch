@@ -1,6 +1,6 @@
-# BankWatch — 2026-12-31
+# BankWatch — 2027-01-01
 
-_Run at 01:32 UTC · 53 targets checked · 0 material · 0 new · 14 unverified_
+_Run at 01:53 UTC · 53 targets checked · 0 material · 0 new · 13 unverified_
 
 > ⚠️ **This run has unverified checks — do not treat as “all clear”.** See the Unverified section.
 
@@ -12,30 +12,16 @@ _None._
 
 _None._
 
-## ⚠️ Unverified — manual review needed (14)
+## ⚠️ Unverified — manual review needed (13)
 - **american_express** · `_listing` — blocked: Unexpected HTTP 404
   - https://www.americanexpress.com/en-au/credit-cards/
-- **anz** · `anz-rewards-black` — blocked: bot challenge detected
-  - https://www.anz.com.au/personal/credit-cards/rewards-black/
-- **qantas_money** · `qm-everyday` — blocked: Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qantasmoney.com/credit-cards/everyday
-Call log:
-navigating to "https://www.qantasmoney.com/credit-cards/everyday", waiting until "domcontentloaded"
-
+- **qantas_money** · `qm-everyday` — blocked: bot challenge detected
   - https://www.qantasmoney.com/credit-cards/everyday
-- **qantas_money** · `qm-platinum` — blocked: Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qantasmoney.com/credit-cards/platinum
-Call log:
-navigating to "https://www.qantasmoney.com/credit-cards/platinum", waiting until "domcontentloaded"
-
+- **qantas_money** · `qm-platinum` — blocked: bot challenge detected
   - https://www.qantasmoney.com/credit-cards/platinum
-- **qantas_money** · `qm-titanium` — blocked: Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qantasmoney.com/credit-cards/titanium
-Call log:
-navigating to "https://www.qantasmoney.com/credit-cards/titanium", waiting until "domcontentloaded"
-
+- **qantas_money** · `qm-titanium` — blocked: bot challenge detected
   - https://www.qantasmoney.com/credit-cards/titanium
-- **qantas_money** · `_listing` — blocked: Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qantasmoney.com/credit-cards
-Call log:
-navigating to "https://www.qantasmoney.com/credit-cards", waiting until "domcontentloaded"
-
+- **qantas_money** · `_listing` — blocked: bot challenge detected
   - https://www.qantasmoney.com/credit-cards
 - **hsbc** · `hsbc-premier` — blocked: Unexpected HTTP 404
   - https://www.hsbc.com.au/credit-cards/products/premier-world-mastercard/
@@ -62,9 +48,9 @@ _None._
 
 _None._
 
-## ✅ Verified, no change (32)
+## ✅ Verified, no change (33)
 
-_32 of 53 targets verified unchanged. 14 could not be verified (above)._
+_33 of 53 targets verified unchanged. 13 could not be verified (above)._
 
 ---
 _BankWatch monitors official bank domains only. General information, not financial advice._
